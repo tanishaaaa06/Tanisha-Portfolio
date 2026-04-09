@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanisha Shrivastava — Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">ts<span>.</span>dev</div>
+  <ul class="nav-links">
+    <li><a href="#about">about</a></li>
+    <li><a href="#skills">skills</a></li>
+    <li><a href="#education">education</a></li>
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#certifications">certs</a></li>
+  </ul>
+  <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+    <span id="themeIcon">☀️</span>
+    <span id="themeLabel">Light</span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-tag" id="hero-tag"></div>
+    <h1 class="hero-name" id="hero-name"></h1>
+    <p class="hero-subtitle" id="hero-subtitle"></p>
+    <div class="hero-contacts" id="hero-contacts"></div>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">View Projects →</a>
+      <a href="#about" class="btn-outline">About me</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label reveal">// about</div>
+  <h2 class="section-title reveal">Who I Am<span>.</span></h2>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <div id="about-paragraphs"></div>
+      <div class="stats-row" id="about-stats"></div>
+    </div>
+    <div class="code-card reveal reveal-delay-2">
+      <div class="code-header">
+        <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+        <span class="code-filename">about.java</span>
+      </div>
+      <div class="code-body">
+        <div><span class="c-purple">public class</span> <span class="c-orange">Developer</span> {</div>
+        <div>&nbsp;&nbsp;<span class="c-purple">private</span> <span class="c-blue2">String</span> name = <span class="c-str">"Tanisha"</span>;</div>
+        <div>&nbsp;&nbsp;<span class="c-purple">private</span> <span class="c-blue2">String</span> role = <span class="c-str">"CS Student"</span>;</div>
+        <div>&nbsp;&nbsp;<span class="c-purple">private</span> <span class="c-blue2">int</span> year = <span class="c-orange">2026</span>;</div>
+        <div>&nbsp;</div>
+        <div>&nbsp;&nbsp;<span class="c-blue2">String[]</span> skills = {</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-str">"Java"</span>, <span class="c-str">"JavaScript"</span>,</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-str">"HTML/CSS"</span>, <span class="c-str">"SQL"</span>,</div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-str">"REST APIs"</span>, <span class="c-str">"OOP"</span></div>
+        <div>&nbsp;&nbsp;};</div>
+        <div>&nbsp;</div>
+        <div>&nbsp;&nbsp;<span class="c-cmt">// Always learning, always building</span></div>
+        <div>}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-label reveal">// skills</div>
+  <h2 class="section-title reveal">Technical Stack<span>.</span></h2>
+  <div class="skills-grid" id="skills-grid"></div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-label reveal">// education</div>
+  <h2 class="section-title reveal">Academic Journey<span>.</span></h2>
+  <div class="timeline" id="education-timeline"></div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label reveal">// projects</div>
+  <h2 class="section-title reveal">Things I've Built<span>.</span></h2>
+  <div class="projects-grid" id="projects-grid"></div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="section-label reveal">// certifications</div>
+  <h2 class="section-title reveal">Credentials<span>.</span></h2>
+  <div class="certs-grid" id="certs-grid"></div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">ts.dev</div>
+  <div class="footer-copy">© 2026 Tanisha Shrivastava · Built with passion</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

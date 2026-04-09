@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "tag": "Available for opportunities",
+    "firstName": "Tanisha",
+    "lastName": "Shrivastava",
+    "subtitle": "CS Engineering Student &nbsp;·&nbsp; Java & Frontend Developer &nbsp;·&nbsp; API Integration",
+    "contacts": [
+      { "url": "mailto:tanishashrivastava.chiku@gmail.com", "icon": "✉", "text": "tanishashrivastava.chiku@gmail.com" },
+      { "url": "#", "icon": "📞", "text": "+91 82258 61396" },
+      { "url": "#", "icon": "🔗", "text": "LinkedIn" },
+      { "url": "#", "icon": "💻", "text": "GitHub" }
+    ]
+  },
+  "about": {
+    "paragraphs": [
+      "I'm a <strong>B.Tech Computer Science Engineering student</strong> at LNCT University, Bhopal — graduating in 2026. I build responsive, API-integrated web applications with a focus on clean architecture and user-centric design.",
+      "My approach blends <strong>strong fundamentals in Java and OOP</strong> with modern front-end skills. I believe in writing code that is not just functional but readable, scalable, and maintainable.",
+      "When I'm not coding, I'm earning certifications — from ServiceNow administration to AWS and Cybersecurity — to stay sharp across the full technology landscape."
+    ],
+    "stats": [
+      { "num": "7.76", "label": "CGPA" },
+      { "num": "4+", "label": "Certifications" },
+      { "num": "2+", "label": "Projects Built" }
+    ]
+  },
+  "skills": [
+    {
+      "icon": "⚡",
+      "title": "Languages",
+      "tags": ["Java", "JavaScript", "SQL"]
+    },
+    {
+      "icon": "🎨",
+      "title": "Frontend",
+      "tags": ["HTML5", "CSS3", "Responsive Design", "REST API"]
+    },
+    {
+      "icon": "🧠",
+      "title": "Core Concepts",
+      "tags": ["OOP", "DBMS", "Data Structures", "Async JS"]
+    },
+    {
+      "icon": "☁️",
+      "title": "Cloud & Platforms",
+      "tags": ["AWS", "ServiceNow", "GitHub"]
+    }
+  ],
+  "education": [
+    {
+      "school": "LNCT University, Bhopal, MP",
+      "date": "2022 – 2026",
+      "degree": "Bachelor of Technology — Computer Science Engineering",
+      "grade": "● 7.76 CGPA"
+    },
+    {
+      "school": "St Jude's Hr Sec School, Khargone, MP",
+      "date": "2021 – 2022",
+      "degree": "Higher Secondary School — CBSE",
+      "grade": "● 81%"
+    },
+    {
+      "school": "St Jude's Hr Sec School, Khargone, MP",
+      "date": "2019 – 2020",
+      "degree": "Senior Secondary School — CBSE",
+      "grade": "● 75.4%"
+    }
+  ],
+  "projects": [
+    {
+      "icon": "🔍",
+      "link": "#",
+      "linkText": "↗ GitHub",
+      "title": "GitHub User Search Tool",
+      "stack": "HTML · CSS · JavaScript · REST API",
+      "details": [
+        "API-integrated app that fetches and displays GitHub user profiles dynamically",
+        "Real-time search with async JavaScript and REST API calls",
+        "Displays repos, followers and user stats in a structured UI"
+      ]
+    },
+    {
+      "icon": "📰",
+      "link": "#",
+      "linkText": "↗ GitHub",
+      "title": "News Application",
+      "stack": "HTML · CSS · JavaScript · News API",
+      "details": [
+        "Responsive app displaying real-time global news updates via external API",
+        "Category-based filtering to show relevant articles by user selection",
+        "Optimised for performance and seamless experience across all devices"
+      ]
+    }
+  ],
+  "certifications": [
+    { "badgeClass": "snow", "badgeIcon": "🏅", "name": "ServiceNow Certified System Administrator (CSA)" },
+    { "badgeClass": "snow", "badgeIcon": "🏅", "name": "ServiceNow Certified Application Developer (CAD)" },
+    { "badgeClass": "aws", "badgeIcon": "☁️", "name": "AWS Cloud Foundations" },
+    { "badgeClass": "cisco", "badgeIcon": "🛡️", "name": "Cisco Networking Academy — Cybersecurity" }
+  ]
+}
